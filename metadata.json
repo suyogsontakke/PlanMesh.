@@ -1,0 +1,6 @@
+{
+  "name": "PlanMesh.",
+  "description": "The ultimate Gen Z travel planner. Create aesthetic, personalized itineraries with AI and 3D visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
